@@ -1,0 +1,327 @@
+@font-face {
+    font-family: 'Quilin';
+    src: url('/brazilian trends/fonts/Quilin_PersonalUse.otf') format('opentype');
+    /* font-weight: 900; */
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quilin', sans-serif;
+}
+
+header {
+    width: 100%;
+    padding: 0 60px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+    justify-content: space-around;
+}
+
+.logo {
+    font-style: regular;
+    font-weight: 400;
+    color: #BE2233;
+
+}
+
+.search-container {
+    background-color: #F4D9D2;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-container input {
+    border: none;
+    background-color: transparent;
+    padding: 6px;
+    width: 300px;
+    font-size: 16px;
+    color: #CC876A;
+}
+
+.search-container input::placeholder {
+    color: #CC876A;
+}
+
+a, .blue-text {
+    text-decoration: none;
+    color: #346D9E;
+    padding: 0;
+}
+
+.pink-text {
+    color: #CC876A;
+}
+
+.account {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.account div {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+.zero {
+    padding: 10px;
+    color: white;
+    background-color: #CC876A;
+    border-radius: 50%;
+    width: 40px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 60px;
+    border-top: 2px solid #CC876A;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+main .hero, main .hero .image {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+main .hero .image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+main .hero .text {
+    position: absolute;
+    font-weight: 700;
+    text-align: center;
+    max-width: 800px;
+    padding: 20px;
+}
+
+main .hero .text h1 {
+    color: #BE2233;
+    font-size: 65px;
+}
+
+main .hero .text h2 {
+    color: white;
+    font-size: 40px;
+    
+}
+
+.lancamentos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 60px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.section-title {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #CC876A;
+    font-size: 40px;
+}
+
+.produtos-container {
+    width: 100%;
+    display: flex;
+    padding: 0 60px;
+    flex-wrap: wrap;
+    justify-content: center;   
+    gap: 20px;
+}
+
+.produto {
+    border: 2px solid #DEDEDE;
+    border-radius: 10px;
+    width: 247px;
+    max-height: 400px;
+}
+
+.produto-details {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    gap: 5px;
+    color: #346D9E;
+}
+
+.lancamento-tag {
+    top: -29px;
+    margin: 0 auto;
+    position: relative;
+    width: 40%;
+    background-color: #346D9E;
+    padding: 5px;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+}
+
+#name {
+    color: #CC876A;
+    margin-top: -20px;
+}
+
+.categories {
+    width: 100%;
+    display: flex;
+    padding: 0 60px;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 60px;
+    margin-bottom: 0;
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 46%;
+    text-align: center;
+    font-size: 70px;
+    color: white;
+}
+
+.category img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    
+}
+
+.category h1 {
+    position: relative;
+    top: -50%;
+}
+
+footer {
+    background-color: #2668A2;
+    justify-content: space-between;
+    width: 100%;
+    padding: 40px 60px;
+    display: flex;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.newsletter {
+    width: 100%;
+    border-bottom: 2px solid #F4D9D2;
+    padding-bottom: 30px;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.newsletter .email {
+    background-color: #F4D9D2;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.email input {
+    border: none;
+    background-color: transparent;
+    padding: 10px;
+    width: 60%;
+    font-size: 16px;
+    color: #CC876A;
+    
+}
+
+#submit-button {
+    background-color: #CC876A;
+    color: white;
+    border-radius: 10px;
+    width: 40%;
+}
+
+.institucional a {
+    color: #CCAD6E;
+
+}
+
+.sociais {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.institucional {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.institucional p {
+    font-size: 18px;
+}
+
+.atendimento div {
+    display: flex;
+    gap: 5px;
+}
+
+.pagamento {
+    text-align: center;
+}
+
+#email-image {
+    border: 1px solid white;
+}
+
+.atendimento p, #orange {
+    color: #CCAD6E;
+}
+
+footer p, footer h1 {
+    color: white;
+}
+
+.brazilian {
+    width: 100%;
+    text-align: center;
+}
